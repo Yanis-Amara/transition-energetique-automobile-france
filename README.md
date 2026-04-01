@@ -1,4 +1,4 @@
-### 🚗 La fin du diesel : analyse de la transition énergétique du marché automobile français (2010 à 2025)
+### La fin du diesel : analyse de la transition énergétique du marché automobile français (2010 à 2025)
 
 ## Contexte
 
