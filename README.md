@@ -47,13 +47,6 @@ Licence Ouverte Etalab.
 - **Données constructeurs** : estimations issues des rapports annuels publics
 - **Licence** : Licence Ouverte Etalab
 
-## Lancer le projet
-```bash
-git clone https://github.com/TON_USERNAME/transition-energetique-automobile-france.git
-cd transition-energetique-automobile-france
-pip install -r requirements.txt
-python analyse_renault.py
-```
 
 ## Stack technique
 
