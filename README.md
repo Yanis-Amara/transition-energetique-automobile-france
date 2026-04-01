@@ -58,9 +58,4 @@ python analyse_renault.py
 ## Stack technique
 
 Python · Pandas · Matplotlib · Seaborn · OpenPyXL
-"""
 
-with open('/content/drive/MyDrive/transition-energetique-automobile-france/README.md',
-          'w', encoding='utf-8') as f:
-    f.write(readme)
-print("✅ README créé")
